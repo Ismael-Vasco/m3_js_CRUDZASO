@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Super Admin",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "rol": "Admin",
+      "img": "https://shop.nopcypher.com/images/extension/super-admin/superadmin-image.png"
+
+    },
+    {
+      "id": "2",
+      "name": "user",
+      "email": "user@gmail.com",
+      "password": "123",
+      "rol": "User",
+      "img": "https://e7.pngegg.com/pngimages/46/258/png-clipart-faces-faces-thumbnail.png"
+    }
+  ],
+  "status": [
+    {
+      "id": "1",
+      "name": "pending"
+    },
+    {
+      "id": "2",
+      "name": "in progress"
+    },
+    {
+      "id": "3",
+      "name": "completed"
+    }
+  ],
+  "priorities": [
+    {
+      "id": "1",
+      "name": "high"
+    },
+    {
+      "id": "2",
+      "name": "medium"
+    },
+    {
+      "id": "3",
+      "name": "low"
+    }
+  ],
+  "tasks":[
+    {
+      "id": "1",
+      "name": "Update Documentation",
+      "user_id": "2",
+      "status_id": "1",
+      "priority_id": "2",
+      "due_data": "Oct 24, 2025"
+    }
+  ]
+
+}
