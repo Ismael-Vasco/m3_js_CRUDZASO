@@ -337,7 +337,7 @@ async function editTask(taskId) {
         // 4. POST del formulario
         document.querySelector('.save-task')
             .addEventListener('click', () => {
-                let user_id = users_;
+                let user_id = users_.id;
                 let status_id = document.querySelector('#status_id');
                 let taskName = document.querySelector('#taskName');
                 let prio_id = document.querySelector('#prio_id');
@@ -452,5 +452,6 @@ async function dashboard() {
 
     
 }
+
 
 showTable()
